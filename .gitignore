@@ -20,3 +20,10 @@ env/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Local editor settings
+.vscode/
+
+# Generated Part 4 outputs
+part4_sql/data/cleaned/
+part4_sql/*.sqlite
